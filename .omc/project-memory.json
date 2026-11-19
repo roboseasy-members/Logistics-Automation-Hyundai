@@ -1,0 +1,93 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1795059058262,
+  "projectRoot": "/home/khw/study",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "1장": {
+      "path": "1장",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1795059058258,
+      "keyFiles": []
+    },
+    "2장": {
+      "path": "2장",
+      "purpose": null,
+      "fileCount": 9,
+      "lastAccessed": 1795059058260,
+      "keyFiles": [
+        "01.노드 · 토픽 · publish · subscribe.md",
+        "02.cmd_vel로 로봇 움직이기.md",
+        "03.라이다 · IMU 보기.md",
+        "04.TF와 odom.md",
+        "05.키보드로 몰면서 SLAM 지도 만들기 (SLAM을 손으로 먼저 체험).md"
+      ]
+    },
+    "3장": {
+      "path": "3장",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1795059058261,
+      "keyFiles": []
+    },
+    "code": {
+      "path": "code",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1795059058261,
+      "keyFiles": []
+    },
+    "lekiwi-logistics": {
+      "path": "lekiwi-logistics",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1795059058261,
+      "keyFiles": [
+        "00_목표.md",
+        "01_패키지_구성.md",
+        "03-09_실물확인목록.md"
+      ]
+    },
+    "sources": {
+      "path": "sources",
+      "purpose": null,
+      "fileCount": 24,
+      "lastAccessed": 1795059058261,
+      "keyFiles": [
+        "01-001.png",
+        "01-002.png",
+        "01-003.png",
+        "01-004.png",
+        "02-001.jpg"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
