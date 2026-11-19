@@ -1,0 +1,5 @@
+# 09장 스테이션: map 좌표 x, y [m] · 도착 방향 yaw_deg [도] · 할 일 task (load 싣기 · unload 내리기 · none 없음)
+HOME: {x: 0.0, y: 0.0, yaw_deg: -90, task: none}
+DOCK: {x: 0.0, y: -0.8, yaw_deg: -90, task: load}
+A: {x: -0.15, y: -0.4, yaw_deg: 180, task: unload}
+B: {x: 0.17, y: -0.4, yaw_deg: 0, task: unload}
