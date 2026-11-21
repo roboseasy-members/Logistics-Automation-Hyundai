@@ -1,1 +1,5 @@
 .vscode
+.omc
+.claude
+__pycache__/
+report_*.csv
