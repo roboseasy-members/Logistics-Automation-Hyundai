@@ -1,0 +1,24 @@
+# lekiwi06 front_camera 20261120_210654: RMS 0.288 px, 20 shots, board 10x7 inner corners @ 25 mm, via lekiwi_zmq_host
+image_width: 640
+image_height: 480
+camera_name: front_camera
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [627.1286853110661, 0.0, 329.2543913471015, 0.0, 627.5027756534416, 265.74109697591837,
+    0.0, 0.0, 1.0]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.01675944716084588, 0.19529459272540006, 0.006957462836978699, 0.0008682612189296701,
+    -0.4210769015725751]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [637.255035086203, 0.0, 329.7615557350934, 0.0, 0.0, 634.6187814302109, 268.468545799378,
+    0.0, 0.0, 0.0, 1.0, 0.0]
