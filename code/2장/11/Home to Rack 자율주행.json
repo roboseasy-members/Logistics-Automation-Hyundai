@@ -1,0 +1,403 @@
+{
+  "format": "physical-labs-flow",
+  "version": 1,
+  "name": "Home to Rack 자율주행",
+  "settings": {},
+  "nodes": [
+    {
+      "id": "start",
+      "shape": "start",
+      "pos": [
+        0,
+        -360
+      ]
+    },
+    {
+      "id": "n5",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "RACK으로 이동",
+      "pos": [
+        0,
+        760
+      ],
+      "params": {
+        "command": "python3 go_station.py RACK",
+        "cwd": "~/study/code/2장/08",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 120.0
+      }
+    },
+    {
+      "id": "n11",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "RACK 아루커마커 정렬",
+      "pos": [
+        0,
+        880
+      ],
+      "params": {
+        "command": "python3 aruco_align_nav.py RACK --go",
+        "cwd": "~/study/code/2장/11",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 60.0,
+        "result_var": ""
+      }
+    },
+    {
+      "id": "n12",
+      "shape": "end",
+      "pos": [
+        640,
+        1300
+      ]
+    },
+    {
+      "id": "n13",
+      "shape": "block",
+      "category": "code",
+      "action": "count",
+      "title": "이동 count",
+      "pos": [
+        0,
+        -260
+      ],
+      "params": {
+        "var": "count",
+        "add": 0
+      }
+    },
+    {
+      "id": "n14",
+      "shape": "condition",
+      "action": "compare",
+      "title": "이동 count 2번 확인",
+      "pos": [
+        0,
+        380
+      ],
+      "params": {
+        "var": "count",
+        "op": "<",
+        "value": 2.0
+      }
+    },
+    {
+      "id": "n15",
+      "shape": "block",
+      "category": "code",
+      "action": "count",
+      "title": "count +1",
+      "pos": [
+        0,
+        1280
+      ],
+      "params": {
+        "var": "count",
+        "add": 1
+      }
+    },
+    {
+      "id": "n17",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "HOME으로 이동",
+      "pos": [
+        0,
+        980
+      ],
+      "params": {
+        "command": "python3 go_station.py HOME",
+        "cwd": "~/study/code/2장/08",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 120.0,
+        "result_var": ""
+      }
+    },
+    {
+      "id": "n18",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "HOME 아루커마커 정렬",
+      "pos": [
+        0,
+        1100
+      ],
+      "params": {
+        "command": "python3 aruco_align_nav.py HOME --go",
+        "cwd": "~/study/code/2장/11",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 60.0,
+        "result_var": ""
+      }
+    },
+    {
+      "id": "n20",
+      "shape": "condition",
+      "action": "compare",
+      "pos": [
+        0,
+        560
+      ],
+      "params": {
+        "var": "loc_name",
+        "op": "==",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "n21",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "HOME으로 이동",
+      "pos": [
+        360,
+        760
+      ],
+      "params": {
+        "command": "python3 go_station.py HOME",
+        "cwd": "~/study/code/2장/08",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 120.0,
+        "result_var": ""
+      }
+    },
+    {
+      "id": "n22",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "HOME 아루커마커 정렬",
+      "pos": [
+        360,
+        880
+      ],
+      "params": {
+        "command": "python3 aruco_align_nav.py HOME --go",
+        "cwd": "~/study/code/2장/11",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 60.0,
+        "result_var": ""
+      }
+    },
+    {
+      "id": "n23",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "RACK으로 이동",
+      "pos": [
+        360,
+        980
+      ],
+      "params": {
+        "command": "python3 go_station.py RACK",
+        "cwd": "~/study/code/2장/08",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 120.0,
+        "result_var": ""
+      }
+    },
+    {
+      "id": "n24",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "RACK 아루커마커 정렬",
+      "pos": [
+        360,
+        1100
+      ],
+      "params": {
+        "command": "python3 aruco_align_nav.py RACK --go",
+        "cwd": "~/study/code/2장/11",
+        "nav_state": "on",
+        "torque_on": false,
+        "timeout_s": 60.0,
+        "result_var": ""
+      }
+    },
+    {
+      "id": "n25",
+      "shape": "block",
+      "category": "drive",
+      "action": "nav_on",
+      "title": "HOME에서 자율주행 켜기",
+      "pos": [
+        0,
+        140
+      ],
+      "params": {
+        "map": "map.yaml",
+        "start": {
+          "station": "HOME"
+        }
+      }
+    },
+    {
+      "id": "n26",
+      "shape": "block",
+      "category": "code",
+      "action": "run",
+      "title": "아루커마커 위치 확인",
+      "pos": [
+        0,
+        -120
+      ],
+      "params": {
+        "command": "python3 station_check.py",
+        "cwd": "~/study/code/2장/11",
+        "nav_state": "any",
+        "torque_on": false,
+        "timeout_s": 120.0,
+        "result_var": "loc_name"
+      }
+    },
+    {
+      "id": "n27",
+      "shape": "block",
+      "category": "drive",
+      "action": "nav_on",
+      "title": "RACK에서 자율주행 켜기",
+      "pos": [
+        360,
+        140
+      ],
+      "params": {
+        "map": "map.yaml",
+        "start": {
+          "station": "RACK"
+        }
+      }
+    },
+    {
+      "id": "n28",
+      "shape": "condition",
+      "action": "compare",
+      "pos": [
+        0,
+        0
+      ],
+      "params": {
+        "var": "loc_name",
+        "op": "==",
+        "value": 1.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "n14",
+      "to": "n12",
+      "port": "no"
+    },
+    {
+      "from": "n15",
+      "to": "n14",
+      "port": "next"
+    },
+    {
+      "from": "n5",
+      "to": "n11",
+      "port": "next"
+    },
+    {
+      "from": "n11",
+      "to": "n17",
+      "port": "next"
+    },
+    {
+      "from": "n17",
+      "to": "n18",
+      "port": "next"
+    },
+    {
+      "from": "n18",
+      "to": "n15",
+      "port": "next"
+    },
+    {
+      "from": "n20",
+      "to": "n5",
+      "port": "yes"
+    },
+    {
+      "from": "n21",
+      "to": "n22",
+      "port": "next"
+    },
+    {
+      "from": "n22",
+      "to": "n23",
+      "port": "next"
+    },
+    {
+      "from": "n23",
+      "to": "n24",
+      "port": "next"
+    },
+    {
+      "from": "n20",
+      "to": "n21",
+      "port": "no"
+    },
+    {
+      "from": "n24",
+      "to": "n15",
+      "port": "next"
+    },
+    {
+      "from": "start",
+      "to": "n13",
+      "port": "next"
+    },
+    {
+      "from": "n14",
+      "to": "n20",
+      "port": "yes"
+    },
+    {
+      "from": "n13",
+      "to": "n26",
+      "port": "next"
+    },
+    {
+      "from": "n26",
+      "to": "n28",
+      "port": "next"
+    },
+    {
+      "from": "n28",
+      "to": "n25",
+      "port": "yes"
+    },
+    {
+      "from": "n28",
+      "to": "n27",
+      "port": "no"
+    },
+    {
+      "from": "n25",
+      "to": "n14",
+      "port": "next"
+    },
+    {
+      "from": "n27",
+      "to": "n14",
+      "port": "next"
+    }
+  ]
+}
