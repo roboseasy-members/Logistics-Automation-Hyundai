@@ -78,6 +78,11 @@ python make_aruco_a4_20mm.py     # → aruco_id0-4_x30_20mm_A4.pdf
 
 체커보드 [Checkerboard-A4-25mm-10x7.pdf](https://markhedleyjones.com/media/projects/calibration-checkerboard-collection/Checkerboard-A4-25mm-10x7.pdf)를 100%로 인쇄해 평평한 판에 붙인다.
 
+> **먼저: 그 로봇의 팔(모터) 보정 파일이 있어야 한다.** 로봇에 `~/.cache/huggingface/lerobot/calibration/robots/lekiwi/<호스트 이름>.json`(예: `lekiwi02.json`)이 없으면 영상이 오지 않는다 (`10 초 안에 관측이 오지 않았다`, 로봇 bringup 로그에 `보정 파일이 없습니다`). </br>
+> 카메라 캘리브레이션 자체는 팔 보정과 상관없다. 영상을 실어 오는 `lekiwi_zmq_host`의 관측 메시지가 lerobot LeKiwi 형식이라 **로봇 상태(팔 관절 6 + 바닥 속도 3) + 카메라 영상**이 한 메시지인데, 상태가 없으면 메시지를 아예 보내지 않기 때문이다. 팔 관절 값은 팔 보정 파일로 모터 값을 바꿔야 나온다: </br>
+> 팔 보정 없음 → 팔 상태 없음 → 관측 안 보냄 → 영상도 안 옴. </br>
+> 그래서 **팔(모터) 캘리브레이션을 먼저 한다** (lerobot, id = 로봇 호스트 이름). ③ `aruco_viewer.py`도 같은 통로라 마찬가지다.
+
 ```bash
 cd camera_calibration
 python calibrate_camera.py --robot lekiwi12 --remote 10.42.0.195
