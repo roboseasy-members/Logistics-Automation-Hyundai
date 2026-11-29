@@ -6,6 +6,6 @@ HOME:
   yaw_deg: 0.73
 RACK:
   ids: [2, 3]
-  x: -0.0012
-  z: 0.2416
-  yaw_deg: 1.0
+  x: 0.0022
+  z: 0.273
+  yaw_deg: 0.18
