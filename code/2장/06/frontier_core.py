@@ -18,7 +18,7 @@ import yaml
 
 UNKNOWN = -1
 FREE_MAX = 49  # 0~49 = 빈 칸. 살아 있는 지도에서 처음 본 빈 칸은 48~49 → 25로 두면 새로 본 곳을 놓친다
-ROBOT_RADIUS = 0.22  # [m] nav2_params.yaml의 robot_radius
+ROBOT_RADIUS = 0.22  # [m] 접은 팔 끝까지 (08장 Nav2 robot_radius는 0.20)
 MARGIN = 0.05  # [m] 목표는 벽에서 반경 + 여유 = 0.27 m 이상 떨어진 칸에만 둔다
 MIN_FRONTIER = 5  # [칸] 이보다 작은 묶음은 벽 틈 · 잡음으로 보고 버린다
 POTENTIAL_SCALE = 3.0  # 비용 = 3 x 경로[m] - 1 x 크기[m] → 가까운 것 먼저, 거리가 비슷하면 큰 것
