@@ -17,7 +17,7 @@ LeKiwi 모바일 매니퓰레이터로 **ROS 2 → 지도 만들기 → 자율�
 |------|------|
 | `수강생용/` | 수업 때 보며 따라 하는 **짧은 실습 자료** |
 | `강사용/` | 강사가 수업 전에 공부하는 **자세한 자료** (수강생용과 파일 이름이 같다) |
-| `code/2장/NN/` | 장마다 실습 코드 — 수업 중에는 `cd ~/study/code/2장/NN` |
+| `code/2장/NN/` | 장마다 실습 코드 — 수업 중에는 `cd ~/Logistics-Automation-Hyundai/code/2장/NN` |
 | `camera_calibration-aurco/` | ArUco 마커 인쇄 · 카메라 캘리브레이션 도구 |
 | `lekiwi-logistics/` | 교육 목표 · 패키지 구성 · 실물 확인 목록 |
 
@@ -47,7 +47,7 @@ LeKiwi 모바일 매니퓰레이터로 **ROS 2 → 지도 만들기 → 자율�
 ## 시작하기
 
 ```bash
-git clone https://github.com/roboseasy-members/Logistics-Automation-Hyundai.git ~/study
+git clone https://github.com/roboseasy-members/Logistics-Automation-Hyundai.git ~/Logistics-Automation-Hyundai
 ```
 
 그다음 [수강생용/2장/01장](수강생용/2장/01.노드%20·%20토픽%20·%20publish%20·%20subscribe.md)부터 차례로 따라 한다.

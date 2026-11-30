@@ -2,7 +2,7 @@
 
 자리 이름을 차례로 준다. 첫 이름 = 로봇이 지금 서 있는 출발 자리 (2D Pose Estimate 를 준 곳).
 한 바퀴 = 출발 자리에서 나머지 자리를 차례로 돌고 출발 자리로 돌아온다. 자리마다 Nav2로 근처까지 → 그 자리 마커로 정렬.
-Nav2 자리는 08장 save_station.py의 ~/study/code/2장/08/stations.yaml (HOME · RACK),
+Nav2 자리는 08장 save_station.py의 ~/Logistics-Automation-Hyundai/code/2장/08/stations.yaml (HOME · RACK),
 정렬 목표는 이 폴더의 stations_aruco.yaml (HOME · RACK, 5절 · 6-2절 --teach).
 
 정렬 명령은 /cmd_vel 이 아니라 Nav2 의 cmd_vel_nav 로 보낸다 → velocity_smoother → collision_monitor → /cmd_vel.

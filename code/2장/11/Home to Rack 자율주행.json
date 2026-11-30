@@ -24,7 +24,7 @@
       ],
       "params": {
         "command": "python3 go_station.py RACK",
-        "cwd": "~/study/code/2장/08",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/08",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 120.0
@@ -42,7 +42,7 @@
       ],
       "params": {
         "command": "python3 aruco_align_nav.py RACK --go",
-        "cwd": "~/study/code/2장/11",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/11",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 60.0,
@@ -114,7 +114,7 @@
       ],
       "params": {
         "command": "python3 go_station.py HOME",
-        "cwd": "~/study/code/2장/08",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/08",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 120.0,
@@ -133,7 +133,7 @@
       ],
       "params": {
         "command": "python3 aruco_align_nav.py HOME --go",
-        "cwd": "~/study/code/2장/11",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/11",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 60.0,
@@ -166,7 +166,7 @@
       ],
       "params": {
         "command": "python3 go_station.py HOME",
-        "cwd": "~/study/code/2장/08",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/08",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 120.0,
@@ -185,7 +185,7 @@
       ],
       "params": {
         "command": "python3 aruco_align_nav.py HOME --go",
-        "cwd": "~/study/code/2장/11",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/11",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 60.0,
@@ -204,7 +204,7 @@
       ],
       "params": {
         "command": "python3 go_station.py RACK",
-        "cwd": "~/study/code/2장/08",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/08",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 120.0,
@@ -223,7 +223,7 @@
       ],
       "params": {
         "command": "python3 aruco_align_nav.py RACK --go",
-        "cwd": "~/study/code/2장/11",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/11",
         "nav_state": "on",
         "torque_on": false,
         "timeout_s": 60.0,
@@ -259,7 +259,7 @@
       ],
       "params": {
         "command": "python3 station_check.py",
-        "cwd": "~/study/code/2장/11",
+        "cwd": "~/Logistics-Automation-Hyundai/code/2장/11",
         "nav_state": "any",
         "torque_on": false,
         "timeout_s": 120.0,
