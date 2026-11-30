@@ -42,7 +42,7 @@ def save_station(name, x, y, yaw, path=STATIONS):
 	return old
 
 
-def current_pose(node, timeout_sec=5.0):
+def current_pose(node, timeout_sec=20.0):
 	"""TF map → base_footprint를 읽어 (x, y, yaw_deg). 못 읽으면 None."""
 	buffer = Buffer()
 	TransformListener(buffer, node)
@@ -65,7 +65,7 @@ def main():
 	node.destroy_node()
 	rclpy.try_shutdown()
 	if pose is None:
-		sys.exit('5초 안에 map → base_footprint를 못 읽었다. 2D Pose Estimate를 했는지, 터미널 네 줄을 했는지 본다')
+		sys.exit('20초 안에 map → base_footprint를 못 읽었다. 2D Pose Estimate를 했는지, 터미널 네 줄을 했는지 본다')
 	x, y, yaw = pose
 	old = save_station(name, x, y, yaw)
 	print(f'{name} 저장: x={x:+.3f} m  y={y:+.3f} m  방향={yaw:+.1f}°  → {STATIONS}')
